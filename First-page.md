@@ -1,0 +1,5 @@
+I forgot this, so I'm writing it now and reflecting on the first week. Looking back on that week, I read the textbook up to Level 3 and Bonus Level 1. What I learned in Unity was the basics and how to install it.
+
+Since I was new to Unity, everything had to be learned so I could get the basics down. Setting up the project was the easy part. The other parts were sprites; the importing was simple since I just followed the YouTube video. Same with the setup of the physics since the solution was adding gravity to the RigidBody. The problems were getting the sprite to appear properly at first. The solution was the camera, changing the background, and how it interacted with the game objects on screen.
+
+For recent developments in game & simulation, I would say it was mainly announcements for game releases. The approaching release of GTA 6 is showing, since the industry seems to be trying to avoid having their games release close to GTA. It still makes for a very busy week in gaming with all the releases. 
