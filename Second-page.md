@@ -1,0 +1,4 @@
+Now it's time for the second entry: What I have learned in Unity this time is collision. Mainly, it’s a matter of having the game objects with a Rigidbody and one of the objects having a trigger. Next, the problem was accidentally putting the trigger on the bird, which made the bird phase through the pipes. The solution I thought of at first was the layers, but it wasn’t. I just set the bird’s Rigidbody and got rid of the isTrigger checkmark on it.
+
+Next would be the textbook I read up to level 4. Next is the recent developments in games and simulation. This week was more continued cramming of releases to avoid the late-year major releases. The next Xbox Game Pass wave is setting up for late-month releases, such as the second entry for Minecraft Dungeons. I think this time the developments are continuing the trend from the previous week. With some noticeable amounts of indie and simulation releases this time.
+
