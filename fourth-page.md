@@ -1,0 +1,3 @@
+Okay, now it's time for the fourth entry. Now I read up to level 10 and bonus levels 1,2, and 4. Mainly, this point is pitching the game, so the next bits of Unity to learn have to be whatever I pick for adding to the game. So it would be moving right and left, making collectables. So the answer should be to test those and learn those to start.
+
+Next is the news in gaming development this time. This time, some studio renaming, such as Creative House 2 being renamed to Massive Entertainment. The other is some restructuring. Also, the disk-to-digital for xbox being online now. So this week, the news is a lot of studio restructuring.
