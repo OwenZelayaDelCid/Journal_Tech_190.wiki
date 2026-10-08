@@ -1,0 +1,3 @@
+Now it's time for the fifth page. This week I read levels 11 and 12. The things I learned in Unity are that there is an official tool for storyboarding. It's Cinemachine. I found it on the Unity manual site. I will spend time to learn it. Maybe I'll start with the scenes of the game. maybe questions later, but now it's time to get started and see how to make a storyboard.
+
+As far as news this week. It's some major releases. The main one is Gears of War: E Day. Xbox creates the XP division for movies and tv. The main trend is major releases. The rest is more like last week. 
