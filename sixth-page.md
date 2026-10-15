@@ -1,0 +1,3 @@
+Okay, now it's time for the sixth page of the journal. This week, of course, it's levels 11 and 12, with bonus level 3 in the textbook. For Unity, this week I went on with pixel art for the graphics of the game. I did try to test importing some of the art; it worked, but now I just need to put together more of that art and learn more about pixel art, then use that to make the graphics of my game. 
+
+For the news of this week. It's more studio shifts as Activision takes over the next Halo game from shifts in xbox. The next is the stuff about a new release on Pokopia. It looks like this week is more about news for major releases, with some announcements for various games.
