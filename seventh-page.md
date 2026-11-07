@@ -1,0 +1,1 @@
+Okay, here's the seventh page. What I did this week was the midterm design document. I expanded it form the twwo page pitch.
