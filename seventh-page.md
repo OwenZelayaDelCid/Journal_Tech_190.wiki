@@ -1,3 +1,3 @@
-Okay, here's the seventh page. What I did this week was the midterm design document. I expanded it from the two-page pitch. The main issue was expanding it. I used a Template to extend it from bonus level 3. Then I was able to expand on it by looking at what the game should be like and asking questions about how it should be designed.
+Okay, here's the seventh page. What I did this week was the midterm design document. I expanded it from the two-page pitch. The main issue was expanding it. I used a Template to extend it from bonus level 3. Then I was able to expand on it by looking at what the game should be like and asking questions about how it should be designed. Next plans are to get the resources to start on the game itself.
 
-Next, the news for that week in gaming. EA and BioWare layoffs are affecting projects like the next Mass Effect. Steam had its annual sale for horror discounts on Halloween. The other
+Next, the news for that week in gaming. EA and BioWare layoffs are affecting projects like the next Mass Effect. Steam had its annual sale for horror discounts on Halloween. Th
