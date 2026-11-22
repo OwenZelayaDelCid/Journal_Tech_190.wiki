@@ -1,1 +1,1 @@
-Now is the ninth page. What happens is the
+Now is the ninth page. What happened is that, while going through the video: https://www.youtube.com/watch?v=BLyFESCsIzE&t=1s. I got physics set up. The problem was the player object falling through the floor. Turns out all I had to do was delete the Rigidbody on the floor and create it again. Also, the variable for isGrounded needs to be set to true when colliding with the floor and false when it isn't. 
